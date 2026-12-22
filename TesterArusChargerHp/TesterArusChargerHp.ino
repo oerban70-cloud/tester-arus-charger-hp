@@ -1,5 +1,5 @@
 /*
- * Video YouTube (Short): link menyusul setelah upload
+ * Video YouTube (Short): https://youtube.com/shorts/-BbPR2E6K-8
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
  *
  * Tester Arus Charger HP — ESP32 + INA219 + OLED SSD1306
