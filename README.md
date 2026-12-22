@@ -6,7 +6,7 @@ arus, dan daya yang benar-benar lewat. Tombol memilih klaim batok
 (1/2/3 ampere); bila arus di bawah separuh klaim selama 10 detik,
 LED merah dan buzzer menyala.
 
-Video YouTube (Short): link menyusul setelah upload
+Video YouTube (Short): https://youtube.com/shorts/-BbPR2E6K-8
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
