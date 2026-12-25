@@ -7,6 +7,7 @@ arus, dan daya yang benar-benar lewat. Tombol memilih klaim batok
 LED merah dan buzzer menyala.
 
 Video YouTube (Short): https://youtube.com/shorts/-BbPR2E6K-8
+Video YouTube (tutorial lengkap): https://www.youtube.com/watch?v=IyrfkdvtW34
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
